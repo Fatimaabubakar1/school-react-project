@@ -1,0 +1,235 @@
+body {
+    background-color: #1d024b;
+    font-family: Arial, sans-serif;
+    background: url(../images/body.jpg);
+    background-repeat: no-repeat;
+
+  }
+
+  .profile-picture {
+    height: 50px;
+    width: 50px;
+    border-radius: 100%;
+    display: inline-block;
+   }
+
+.sidebar {
+    width: 200px;
+    height: 288%;
+    position: absolute;
+    background-color: hsl(240, 8%, 97%);
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.sidebar ul li {
+    display: block;
+    padding: 10px;
+    list-style-type: none;
+    color:rgb(38, 36, 38);
+    margin-bottom: 10px;
+}
+
+.sidebar li:hover {
+    background-color: #917192;
+}
+
+.content {
+    height: 100%;
+    padding: 100px;
+    color: white;
+    text-align: center;
+    margin-bottom: 2000px;
+}
+
+.content h2 {
+    margin-bottom: 10px;
+}
+
+
+
+/* Top */
+
+
+/* -----------------Content------------------- */
+
+.top{
+    display: flex;
+    width: 110%;
+    margin-top: 1vw;
+    margin-left: 20%;
+    
+}
+
+.contain{
+    height: fit-content;
+    border-radius: 0.2vw;
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.3);
+    background: #fff;
+    color: #000 
+}
+
+.contain0{
+    width: 50%;
+    padding: 2vw;
+    color: #000
+}
+
+.contain1{
+    width: 60%;
+    padding: 2vw;
+    margin-left: 3vw;
+    color: #000
+}
+
+
+.sub-title{
+    font-size: 2vw;
+    font-weight: 600;
+    color: #000;
+}
+
+.week{
+    color: #000;
+}
+
+
+/* -----------------Assignment------------------- */
+
+.assignments{
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    margin-top: 1vw;
+}
+
+.assignments h3{
+    margin-bottom: 2vw;
+    font-size: 1vw;
+    font-weight: bold;
+}
+
+.assignments p, .assignments a{
+    margin-bottom: 1.5vw;
+    font-size: 1vw;
+    padding: 1vw 1.2vw;
+}
+
+.coursecode{
+    text-align: center;
+}
+
+.assignTitle h3{
+    text-align: center;
+}
+
+.dueDate{
+    text-align: center;
+}
+
+
+.status{
+    display: flex;
+    flex-direction: column;
+}
+
+
+
+.status p{
+    background: green;
+    color: white;
+    border-radius: 10vw;
+    text-align: center;
+    font-size: 0.8vw;
+    font-weight: 800;
+}
+
+.status a{
+    background: red;
+    color: white;
+    border-radius: 10vw;
+    text-align: center;
+    font-size: 0.8vw;
+    font-weight: 800;
+}
+
+/* -----------------Grades------------------- */
+
+.grades{
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    margin-top: 1vw;
+}
+
+.grades h3{
+    margin-bottom: 2vw;
+    font-size: 1vw;
+    font-weight: bold;
+}
+
+.grades p{
+    margin-bottom: 1.5vw;
+    font-size: 1vw;
+    padding: 1vw 1.2vw;
+}
+
+.courseName h3{
+    text-align: center
+
+}
+
+.week{
+    text-align: center;
+}
+
+
+
+/* courses  */
+
+.courses{
+    width: 64%;
+    height: fit-content;
+    margin-top: 2vw;
+    border-radius: 0.2;
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.5);
+    background: #fff;
+    padding: 3vw;
+    position: relative;
+    top: -50%;
+    left: 50%;
+    transform: translate(-50%, 0%);
+    margin-left: 8%;
+}
+
+.courses h1{
+    font-size: 1.5vw;
+    font-weight: 700;
+    color: #000;
+}
+
+.courses div{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    grid-gap: 3vw;
+    margin: 1vw;
+    padding: 1vw;
+    width: fit-content;
+    border-radius: 0.2vw;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.3);
+    background: rgb(22,25,34);
+background: linear-gradient(0deg, rgba(22,25,34,1) 0%, rgba(65,109,136,1) 100%);    color: white;
+}
+
+.courses p{
+    font-size: 1vw;
+    font-weight: 400;
+}
+
+.courses h2{
+    font-size: 1vw;
+}
+
+.courses div{
+    position: relative;
+}

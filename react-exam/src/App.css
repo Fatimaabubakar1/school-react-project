@@ -1,0 +1,36 @@
+.navbar {
+  background-color: #8b3fa9;
+    
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 4rem;
+    width: 100%;
+  
+  }
+  
+   nav img {
+    margin-left: 10px;
+  } 
+  
+  .navbar ul {
+    list-style: none;
+    display: flex;
+  }
+  
+  .navbar ul li{
+    margin-right: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 20px;
+  }
+  
+  .navbar ul li:hover {
+   color: #883c71;
+  }
+
+nav .text-link {
+    text-decoration: inherit;
+    color: inherit;
+}
